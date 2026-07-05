@@ -1,0 +1,17 @@
+{
+  "apps": {
+    "postman": "C:\\Path\\To\\Postman.exe",
+    "vscode": "code"
+  },
+  "sessions": {
+    "example-session": {
+      "description": "Replace this with a session that fits your own workflow",
+      "chromeTabs": [
+        "https://example.com/course",
+        "https://example.com/docs"
+      ],
+      "vscodePath": "C:\\Path\\To\\Your\\Project",
+      "apps": ["postman"]
+    }
+  }
+}

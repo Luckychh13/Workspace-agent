@@ -1,0 +1,14 @@
+{
+  "name": "workspace-agent",
+  "version": "1.0.0",
+  "description": "A command-line AI agent that opens your apps/browser tabs on command, edits its own config to remember new setups, and reads files for you - built as a hands-on intro to tool-calling AI agents.",
+  "main": "src/agent.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/agent.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0"
+  }
+}
